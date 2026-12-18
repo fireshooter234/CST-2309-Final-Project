@@ -1,0 +1,629 @@
+/*
+    File Name: styles.css
+    Fanga Gym - AI-assisted study reference
+*/
+
+/* CSS Reset */
+body, header, nav, main, footer, h1, div, img, figure, figcaption, section, article, aside {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    color: black;
+    font-family: 'Montserrat', Arial, sans-serif;
+    line-height: 1.5;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+h1, h2, h3, nav a {
+    font-family: 'Francois One', sans-serif;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+a {
+    color: #205b85;
+}
+
+[hidden] {
+    display: none;
+}
+
+/* Style rules for header and navigation */
+.site-header {
+    background-color: #338eca;
+    color: white;
+}
+
+.header-bar {
+    padding: 20px;
+}
+
+.header-bar::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.gym-logo {
+    display: block;
+    width: 94px;
+    margin: 0 auto 15px;
+}
+
+.gym-logo img {
+    width: 100%;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+nav li a {
+    display: block;
+    background-color: white;
+    color: #551a8b;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-size: 1.1em;
+    text-decoration: none;
+    text-align: center;
+}
+
+nav li a.active {
+    background-color: #eef5fb;
+    box-shadow: inset 0 -4px 0 #551a8b;
+}
+
+nav li a:hover {
+    background-color: #eef5fb;
+}
+
+/* Style rules for the hero image */
+#hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#hero img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.hero-caption {
+    width: 100%;
+    padding: 25px 20px;
+    text-align: center;
+    color: white;
+}
+
+.hero-caption h1 {
+    font-size: 2.5em;
+    text-shadow: 1px 2px 3px #24567a;
+}
+
+.hero-caption p {
+    font-family: 'Roboto Slab', serif;
+    font-size: 1.1em;
+}
+
+/* Style rules for the main content */
+main {
+    background-color: white;
+    padding: 20px;
+    overflow-wrap: anywhere;
+}
+
+.home-page main {
+    font-size: 1.15em;
+}
+
+#gym-story {
+    margin-bottom: 30px;
+}
+
+.fitness-layout, .grid, .visit-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+#amenities, #programs, #exercises, #testimonial {
+    background-color: #f2f2f2;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    min-width: 0;
+}
+
+#amenities ul, #programs ol {
+    padding-left: 25px;
+}
+
+dt {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+dd {
+    margin: 0 0 10px;
+}
+
+#testimonial {
+    text-align: center;
+}
+
+#testimonial blockquote {
+    margin: 10px 0;
+    font-style: italic;
+}
+
+/* Style rules for trainer pictures */
+.bottom-section {
+    background-color: #338eca;
+    color: white;
+    padding: 20px;
+    margin: 30px -20px 0;
+}
+
+.frame {
+    position: relative;
+    max-width: 450px;
+    margin: 0 auto;
+    opacity: 0.9;
+    box-shadow: 2px 3px 8px #24567a;
+}
+
+.frame:hover {
+    opacity: 1;
+}
+
+.frame img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.pic-text {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    background-color: rgba(0, 0, 0, 0.55);
+    color: white;
+}
+
+.pic-text h3 {
+    margin: 0;
+}
+
+#hours {
+    margin-top: 30px;
+}
+
+/* Style rules for the Visit Us section */
+#visit {
+    background-color: white;
+    padding-top: 30px;
+}
+
+.visit-container {
+    align-items: center;
+}
+
+address {
+    font-style: normal;
+}
+
+.gym-map {
+    width: 100%;
+    height: 300px;
+    border: 0;
+    border-radius: 8px;
+}
+
+/* Style rules for tables */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: white;
+    color: black;
+}
+
+caption {
+    padding: 10px;
+    font-weight: bold;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #7ebfee;
+    color: #163b5c;
+}
+
+tbody tr:nth-child(even) td {
+    background-color: #f2f2f2;
+}
+
+#hours caption {
+    color: white;
+}
+
+#hours th, #hours td {
+    font-size: 0.9rem;
+    padding: 7px 4px;
+}
+
+/* Style rules for the registration page */
+#membership-plans, #membership-registration {
+    max-width: 1000px;
+    margin: 0 auto 30px;
+}
+
+#membership-plans h2, #membership-registration h2,
+.challenge-page main h2 {
+    background-color: #338eca;
+    color: white;
+    text-align: center;
+    padding: 14px;
+    border-radius: 6px;
+}
+
+.plan-table {
+    overflow-x: auto;
+}
+
+.plan-table table {
+    min-width: 520px;
+}
+
+/* Style rules for form elements */
+fieldset {
+    border: 1px solid #ccc;
+    background-color: #f5f5f5;
+    padding: 20px;
+    margin: 0 0 20px;
+    border-radius: 8px;
+    min-width: 0;
+}
+
+legend {
+    color: #205b85;
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+.registration-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input, select, textarea, button {
+    font: inherit;
+}
+
+input:not([type="radio"]):not([type="checkbox"]), select, textarea {
+    width: 100%;
+    min-width: 0;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    padding: 12px;
+    background-color: white;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.workout-options label, .terms-options label {
+    font-weight: normal;
+    margin: 10px 0;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    accent-color: #205b85;
+}
+
+#membership-price {
+    color: #205b85;
+    font-weight: bold;
+}
+
+button {
+    color: white;
+    background-color: #205b85;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #163b5c;
+}
+
+#join-button {
+    display: block;
+    margin: 0 auto;
+}
+
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible {
+    outline: 3px solid #205b85;
+    outline-offset: 3px;
+}
+
+/* Style rules for JavaScript form messages */
+.error, .success {
+    padding: 16px;
+    margin: 0 0 20px;
+    border: 1px solid;
+    border-radius: 5px;
+}
+
+.error {
+    color: #9b1c1c;
+    background-color: rgb(255, 241, 241);
+}
+
+#form-errors h2 {
+    color: #9b1c1c;
+    background-color: transparent;
+    text-align: left;
+    padding: 0;
+    font-size: 1.1em;
+}
+
+.success {
+    background-color: hsl(125, 45%, 94%);
+    color: #195b2a;
+    font-weight: bold;
+}
+
+.invalid {
+    outline: 2px solid #b22222;
+    outline-offset: 2px;
+}
+
+/* Style rules for the weekly challenge page */
+.challenge-page main > section {
+    max-width: 1500px;
+    margin: 0 auto 30px;
+}
+
+#workout-table table {
+    font-size: 0.85em;
+}
+
+#workout-table th, #workout-table td {
+    padding: 7px 4px;
+}
+
+#week-label, .challenge-points {
+    color: #205b85;
+    font-weight: bold;
+}
+
+.challenge-grid, .progress-stats {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.challenge-card {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f5f5f5;
+}
+
+.challenge-card h3 {
+    color: #205b85;
+    margin: 0;
+}
+
+.challenge-card button {
+    margin-top: auto;
+}
+
+.challenge-card.completed {
+    background-color: #eaf7eb;
+    border-color: #26763a;
+}
+
+.completed button {
+    background-color: #26763a;
+}
+
+#challenge-message {
+    min-height: 1.5em;
+    font-weight: bold;
+}
+
+tbody tr.player-row td {
+    background-color: #d6eaf8;
+    font-weight: bold;
+}
+
+.progress-stats p {
+    text-align: center;
+    padding: 15px;
+    margin: 0 0 15px;
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.progress-track {
+    height: 24px;
+    background-color: #e6e6e6;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+#progress-fill {
+    background-color: #338eca;
+    width: 0;
+    height: 100%;
+    transition: width 0.3s;
+}
+
+#reset-challenges {
+    color: #205b85;
+    background-color: white;
+    border: 2px solid #205b85;
+}
+
+/* Style rules for footer content */
+footer {
+    background-color: white;
+    border-top: 1px solid #ddd;
+    padding: 20px;
+    color: black;
+}
+
+footer p {
+    text-align: center;
+    margin: 6px 0;
+    font-size: 0.85em;
+}
+
+footer p a {
+    color: black;
+}
+
+.image-credits {
+    max-width: 1000px;
+    margin: 0 auto 20px;
+    font-size: 0.85em;
+    overflow-wrap: anywhere;
+}
+
+.image-credits ul {
+    padding-left: 20px;
+}
+
+/* Media Query for Tablet Viewport */
+@media screen and (min-width: 630px) {
+
+    #hero {
+        flex-direction: row;
+    }
+
+    #hero img {
+        width: 60%;
+    }
+
+    .hero-caption {
+        width: 40%;
+    }
+
+    main {
+        padding: 30px;
+    }
+
+    .fitness-layout, .visit-container, .registration-row, .challenge-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px;
+    }
+
+    .fitness-layout {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .grid, .progress-stats {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .bottom-section {
+        padding: 30px;
+        margin: 30px -30px 0;
+    }
+
+    #hours th, #hours td, #workout-table th, #workout-table td {
+        padding: 10px;
+        font-size: 1em;
+    }
+
+    .challenge-page main > section {
+        width: 90%;
+    }
+}
+
+/* Media Query for Desktop Viewport */
+@media screen and (min-width: 1015px) {
+
+    .header-bar {
+        padding: 24px 40px;
+    }
+
+    .gym-logo {
+        float: left;
+        width: 110px;
+        margin: 0;
+    }
+
+    nav {
+        float: right;
+        margin-top: 15px;
+    }
+
+    nav li a {
+        font-size: 1.5em;
+        padding: 12px 24px;
+    }
+
+    .hero-caption h1 {
+        font-size: 4em;
+    }
+
+    .hero-caption p {
+        font-size: 1.5em;
+    }
+
+    .challenge-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+

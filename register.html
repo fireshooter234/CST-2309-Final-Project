@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<!-- CST 2309 Final Project By: Ibrahim Sawadogo -->
+<html lang="en-US">
+    <head>
+        <title>Membership Registration - Fanga Gym</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="css/styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="shortcut icon" href="images/favicon.ico">
+        <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+        <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+        <link rel="icon" sizes="192x192" href="images/android-chrome-192.png">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Francois+One&amp;family=Montserrat:wght@400;500;600;700&amp;family=Roboto+Slab:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+        <script src="js/script.js" defer></script>
+    </head>
+    <body class="register-page">
+        <div id="container">
+
+            <!-- Header area for the website name, logo and tagline -->
+            <header class="site-header">
+                <div class="header-bar">
+                    <a class="gym-logo" href="index.html"><img src="images/logo.png" alt="Fanga Gym logo"></a>
+
+            <!-- Nav area to add hyperlinks to other pages on the website -->
+                    <nav aria-label="Main navigation">
+                        <ul>
+                            <li><a href="index.html">About Us</a></li>
+                            <li><a href="register.html" class="active" aria-current="page">Membership Registration</a></li>
+                            <li><a href="creativity.html">Challenges</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <!-- Hero Image -->
+                <figure id="hero">
+                    <img src="images/hero-image.png" alt="Man seated performing an arm curl">
+                    <figcaption class="hero-caption">
+                        <h1>FANGA GYM</h1>
+                        <p>Train Hard. Have Fun. Get Stronger.</p>
+                    </figcaption>
+                </figure>
+            </header>
+
+
+            <main>
+                <!-- Compare the four monthly membership plans. -->
+                <section id="membership-plans">
+                    <h2>Membership Plans, Prices, and Cancellation Policy</h2>
+                    <div class="plan-table">
+                        <table>
+                            <caption>Monthly Membership Plans</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Plan</th>
+                                    <th scope="col">Monthly Price</th>
+                                    <th scope="col">What's Included</th>
+                                    <th scope="col">Cancellation Policy</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Basic</th>
+                                    <td>$25</td>
+                                    <td>Gym equipment and locker rooms</td>
+                                    <td>30 days' notice</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Premium</th>
+                                    <td>$50</td>
+                                    <td>Basic benefits, group classes and fitness challenges</td>
+                                    <td>30 days' notice</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Student</th>
+                                    <td>$20</td>
+                                    <td>Gym access with a valid student ID</td>
+                                    <td>30 days' notice</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Family</th>
+                                    <td>$80</td>
+                                    <td>Gym access for up to four family members</td>
+                                    <td>30 days' notice</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>All plans are billed monthly. Members must provide 30 days' notice before cancelling their membership.</p>
+                </section>
+
+                <section id="membership-registration">
+                    <h2>Membership Registration</h2>
+                    <p>Fill out the form below to join Fanga Gym. All fields are required.</p>
+
+                    <!-- The fieldsets group related form fields. JavaScript validates each field. -->
+                    <form id="registration-form" method="post" novalidate><!-- Start Form -->
+                        <div id="form-errors" role="alert" tabindex="-1" hidden>
+                            <h2>Please fix the following:</h2>
+                            <ul id="error-list"></ul>
+                        </div>
+                        <div id="form-success" role="status" tabindex="-1" hidden></div>
+
+                        <fieldset>
+                            <legend>Personal Information</legend>
+                            <p class="field-heading">Full Name</p>
+                            <div class="registration-row">
+                                <div>
+                                    <label for="first-name">First Name</label>
+                                    <input type="text" id="first-name" name="firstName" placeholder="First Name" autocomplete="given-name" required>
+                                </div>
+                                <div>
+                                    <label for="last-name">Last Name</label>
+                                    <input type="text" id="last-name" name="lastName" placeholder="Last Name" autocomplete="family-name" required>
+                                </div>
+                                <div>
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+                                </div>
+                                <div>
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="555-123-4567" autocomplete="tel" required>
+                                </div>
+                                <div>
+                                    <label for="birth-date">Date of Birth</label>
+                                    <input type="date" id="birth-date" name="birthDate" autocomplete="bday" required>
+                                </div>
+                                <div>
+                                    <label for="age">Age (16–99)</label>
+                                    <input type="number" id="age" name="age" min="16" max="99" step="1" placeholder="Enter your age" required>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Emergency Contact</legend>
+                            <div class="registration-row">
+                                <div>
+                                    <label for="emergency-name">Name</label>
+                                    <input type="text" id="emergency-name" name="emergencyName" placeholder="Full name" required>
+                                </div>
+                                <div>
+                                    <label for="emergency-phone">Phone Number</label>
+                                    <input type="tel" id="emergency-phone" name="emergencyPhone" placeholder="555-123-4567" required>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Membership Details</legend>
+                            <label for="membership">Membership Type</label>
+                            <select id="membership" name="membership" required>
+                                <option value="">Select a membership</option>
+                                <option value="Basic">Basic - $25/month</option>
+                                <option value="Premium">Premium - $50/month</option>
+                                <option value="Student">Student - $20/month</option>
+                                <option value="Family">Family - $80/month</option>
+                            </select>
+                            <p id="membership-price" aria-live="polite">Choose a membership to see your monthly price.</p>
+
+                            <label for="goals">Fitness Goals</label>
+                            <textarea id="goals" name="goals" rows="7" minlength="10" placeholder="Tell us what you hope to achieve at Fanga Gym (at least 10 characters)." required></textarea>
+                        </fieldset>
+
+                        <fieldset class="workout-options">
+                            <legend>Preferred Workout Time</legend>
+                            <label for="time-early-morning"><input type="radio" id="time-early-morning" name="workoutTime" value="Early Morning" required> Early Morning</label>
+                            <label for="time-morning"><input type="radio" id="time-morning" name="workoutTime" value="Morning" required> Morning</label>
+                            <label for="time-afternoon"><input type="radio" id="time-afternoon" name="workoutTime" value="Afternoon" required> Afternoon</label>
+                            <label for="time-evening"><input type="radio" id="time-evening" name="workoutTime" value="Evening" required> Evening</label>
+                            <label for="time-late-night"><input type="radio" id="time-late-night" name="workoutTime" value="Late Night" required> Late Night</label>
+                        </fieldset>
+
+                        <fieldset class="terms-options">
+                            <legend>Terms and Conditions</legend>
+                            <label for="terms"><input type="checkbox" id="terms" name="terms" required> I agree to the gym's terms and conditions.</label>
+                            <label for="billing"><input type="checkbox" id="billing" name="billing" required> I understand the monthly membership charges.</label>
+                            <label for="cancellation"><input type="checkbox" id="cancellation" name="cancellation" required> I agree to the 30-day cancellation policy.</label>
+                            <label for="safety"><input type="checkbox" id="safety" name="safety" required> I agree to follow gym rules and use equipment safely.</label>
+                        </fieldset>
+
+                        <button type="submit" id="join-button">Submit / Join Now</button>
+                    </form><!-- End Form -->
+                </section>
+            </main>
+
+<!-- Footer area to add webpage footer content and image credits -->
+            <footer class="site-footer">
+                <section class="image-credits" aria-label="Image credits">
+                    <h2>Image Credits</h2>
+                    <ul>
+                        <li>logo.png — creator: Ibrahim Sawadogo</li>
+                        <li>hero-image.png — creator: twinsterphoto , iStock, https://www.istockphoto.com/photo/young-african-american-man-sitting-and-lifting-a-dumbbell-with-the-rack-at-gym-gm1162195270-318700325?phrase=black%20biceps&searchscope=image%2Cfilm</li>
+                    </ul>
+                </section>
+                <p>&copy; 2026 Fanga Gym. All Rights Reserved.</p>
+                <p><a href="mailto:info@fangagym.com">info@fangagym.com</a></p>
+            </footer>
+        </div>
+    </body>
+</html>

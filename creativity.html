@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<!-- CST 2309 Final Project By: Ibrahim Sawadogo -->
+<html lang="en-US">
+    <head>
+        <title>Weekly Workout Challenges - Fanga Gym</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="css/styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="shortcut icon" href="images/favicon.ico">
+        <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+        <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+        <link rel="icon" sizes="192x192" href="images/android-chrome-192.png">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Francois+One&amp;family=Montserrat:wght@400;500;600;700&amp;family=Roboto+Slab:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+        <script src="js/script.js" defer></script>
+    </head>
+
+    <body class="challenge-page">
+        <div id="container">
+<!-- Header area for the website name, logo and tagline -->
+            <header class="site-header">
+                <div class="header-bar">
+                    <a class="gym-logo" href="index.html"><img src="images/logo.png" alt="Fanga Gym logo"></a>
+<!-- Nav area to add hyperlinks to other pages on the website -->
+                    <nav aria-label="Main navigation">
+                        <ul>
+                            <li><a href="index.html">About Us</a></li>
+                            <li><a href="register.html">Membership Registration</a></li>
+                            <li><a href="creativity.html" class="active" aria-current="page">Challenges</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <!-- Hero Image -->
+                <figure id="hero">
+                    <img src="images/hero-image.png" alt="Man seated performing an arm curl">
+                    <figcaption class="hero-caption">
+                        <h1>FANGA GYM</h1>
+                        <p>Train Hard. Have Fun. Get Stronger.</p>
+                    </figcaption>
+                </figure>
+            </header>
+
+            <main>
+                <!-- JavaScript creates the challenge cards from an array. -->
+                <section id="workout-table">
+                    <h2>Weekly Workout Challenges</h2>
+                    <p>Complete challenges, earn points, and move up the leaderboard. Each challenge counts once per week. Work at your own pace and take breaks when needed.</p>
+                    <table><!-- Start Table -->
+                        <caption>Weekly Challenge Schedule</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Challenge</th>
+                                <th scope="col">Workout</th>
+                                <th scope="col">Goal</th>
+                                <th scope="col">Points</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Cardio Kickoff</th>
+                                <td>Treadmill or cycling</td>
+                                <td>20 minutes</td>
+                                <td>50</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Squat Challenge</th>
+                                <td>Bodyweight squats</td>
+                                <td>30 reps</td>
+                                <td>75</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Core Challenge</th>
+                                <td>Planks</td>
+                                <td>60 seconds total</td>
+                                <td>75</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Strength Day</th>
+                                <td>Weight training</td>
+                                <td>20 minutes</td>
+                                <td>100</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Group Fitness</th>
+                                <td>Group fitness class</td>
+                                <td>1 class</td>
+                                <td>100</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Recovery Day</th>
+                                <td>Stretching and mobility</td>
+                                <td>15 minutes</td>
+                                <td>100</td>
+                            </tr>
+                        </tbody>
+
+                        <tfoot>
+                            <tr>
+                                <th colspan="3" scope="row">Total Possible Points</th>
+                                <td>500</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+
+                    <p id="week-label"></p>
+
+                    <div id="challenge-list" class="challenge-grid"></div>
+                    <p id="challenge-message" role="status"></p>
+                    <noscript><p>Please enable JavaScript to play and track your progress.</p></noscript>
+                </section>
+
+                    <!-- Prizes section -->
+                    <section id="prizes">
+                        <h2>Challenges Prizes</h2>
+
+                        <div class="grid">
+                            <article class="prize-card">
+                                <figure class="frame">
+                                    <img src="images/prize1.png" alt="PS5 Pro">
+                                    <figcaption class="pic-text"><h3>1st Place PS5 PRO</h3></figcaption>
+                                </figure>
+                            </article>
+
+                            <article class="prize-card">
+                                <figure class="frame">
+                                    <img src="images/prize2.png" alt="Gaming PC">
+                                    <figcaption class="pic-text"><h3>2nd Place Gaming PC</h3></figcaption>
+                                </figure>
+                            </article>
+
+                            <article class="prize-card">
+                                <figure class="frame">
+                                    <img src="images/prize3.png" alt="Samsung TV">
+                                    <figcaption class="pic-text"><h3>3rd Place Samsung TV</h3></figcaption>
+                                </figure>
+                            </article>
+                        </div>
+                    </section>
+
+
+                <!-- The leaderboard is sorted by points whenever a challenge is completed. -->
+                <section id="leaderboard">
+                    <h2>Weekly Leaderboard</h2>
+
+                    <table><!-- Start Table -->
+                        <caption>Weekly Challenge Rankings</caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Rank</th>
+                                <th scope="col">Member</th>
+                                <th scope="col">Score</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="leaderboard-body">
+                            <tr>
+                                <td>1</td>
+                                <td>Bruce Wayne</td>
+                                <td>450</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Clark Kent</td>
+                                <td>400</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Diana Prince</td>
+                                <td>350</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>Steve Rogers</td>
+                                <td>300</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>Peter Parker</td>
+                                <td>250</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>Tony Stark</td>
+                                <td>200</td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td>Miles Morales</td>
+                                <td>150</td>
+                            </tr>
+                            <tr>
+                                <td>8</td>
+                                <td>Barry Allen</td>
+                                <td>100</td>
+                            </tr>
+                            <tr class="player-row">
+                                <td>9</td>
+                                <td>You</td>
+                                <td>0</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <!-- The progress bar and score are updated by JavaScript. -->
+                <section id="your-progress">
+                    <h2>Your Progress</h2>
+                    <div class="progress-stats" aria-live="polite">
+                        <p><strong id="score">0</strong> / <span id="max-score">500</span> points</p>
+                        <p><strong id="completed-count">0</strong> / <span id="challenge-count">6</span> challenges completed</p>
+                        <p><strong id="percent">0%</strong> complete</p>
+                    </div>
+                    <div id="progress-track" class="progress-track" role="progressbar" aria-label="Weekly challenge completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                        <div id="progress-fill"></div>
+                    </div>
+                    <p id="progress-message">Complete your first challenge to get started!</p>
+                    <button type="button" id="reset-challenges">Reset My Progress</button>
+                </section>
+            </main>
+
+<!-- Footer area to add webpage footer content and image credits -->
+            <footer class="site-footer">
+                <section class="image-credits" aria-label="Image credits">
+                    <h2>Image Credits</h2>
+                    <ul>
+                        <li>logo.png — creator: Ibrahim Sawadogo</li>
+                        <li>hero-image.png — creator: twinsterphoto , iStock, https://www.istockphoto.com/photo/young-african-american-man-sitting-and-lifting-a-dumbbell-with-the-rack-at-gym-gm1162195270-318700325?phrase=black%20biceps&searchscope=image%2Cfilm</li>
+                        <li>prize1.png — creator: Playstation, https://media.direct.playstation.com/is/image/sierialto/PS5-Pro-2TB-Hero-1-console-with-dualsense?$Background_Large$</li>
+                        <li>prize2.png — creator: Best Buy, https://pisces.bbystatic.com/image2/BestBuy_US/images/products/81a47657-17ba-4a4a-b014-688139bf1101.jpg;maxHeight=1080;maxWidth=900?format=webp</li>
+                        <li>prize3.png — creator: Target, https://target.scene7.com/is/image/Target/GUEST_2d4e05bf-b7f2-4d88-870d-6ad1f0de8a84?wid=1200&hei=1200&qlt=80</li>
+                    </ul>
+                </section>
+                <p>&copy; 2026 Fanga Gym. All Rights Reserved.</p>
+                <p><a href="mailto:info@fangagym.com">info@fangagym.com</a></p>
+            </footer>
+        </div>
+    </body>
+</html>
